@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 01-01-2027
+
 ### Changed
 * Update `@headlessui/react` to 2.2.10
 * Refresh compatible Vite toolchain dependencies
@@ -26,5 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 * Initial commit for `rescript-headlessui` with all current v2.2 bindings
 
+[0.1.3]: https://github.com/cbowling/rescript-headlessui/compare/v0.1.2...v0.1.3
+[0.1.2]: https://github.com/cbowling/rescript-headlessui/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/cbowling/rescript-headlessui/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/cbowling/rescript-headlessui/compare/HEAD...v0.1.0
