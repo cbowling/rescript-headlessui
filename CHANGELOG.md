@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+* Update `@headlessui/react` to 2.2.10
+* Refresh compatible Vite toolchain dependencies
+* Add the `invalid` prop to `Combobox` and fix the `Field` module import
+
 ## [0.1.2] - 12-02-2024
 
 ### Changed

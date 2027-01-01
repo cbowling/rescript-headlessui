@@ -78,6 +78,7 @@ module Combobox = {
   type comboboxProps<'as_, 'value> = {
     ...Props.common<'as_>,
     disabled?: bool,
+    invalid?: bool,
     value?: 'value,
     defaultValue?: 'value,
     by?: ('value, 'value) => bool,
@@ -296,7 +297,7 @@ module Field = {
     children?: React.component<fieldState>,
   }
 
-  @module("headlessui/react") @react.component(: fieldProps<'as_>)
+  @module("@headlessui/react") @react.component(: fieldProps<'as_>)
   external make: unit => React.element = "Field"
 }
 

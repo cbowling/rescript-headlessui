@@ -39,6 +39,6 @@
     "rescript-webapi": "0.9.1"
   },
   "dependencies": {
-    "@headlessui/react": "2.2.0"
+    "@headlessui/react": "2.2.10"
   }
 }
